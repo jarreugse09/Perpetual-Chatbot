@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perps Chatbot by JOMS</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='styles.css') }}"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body data-script-root="{{ request.script_root|e }}">
+    <div class="main-container">
+      <!-- New Top Section (10% vh) -->
+      <div class="top-section">
+        <div class="left-section">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/en/2/2d/University_of_Perpetual_Help_System_DALTA_logo.png"
+            alt="Logo"
+            class="logo"
+          />
+          <div class="search-bar">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" placeholder="     Search..." />
+          </div>
+        </div>
+
+        <div class="icons">
+          <span><i class="fa-solid fa-house"></i></span>
+          <span><i class="fa-solid fa-video"></i></span>
+          <span><i class="fa-solid fa-user-group"></i></span>
+          <span><i class="fa-solid fa-gamepad"></i></span>
+        </div>
+
+        <div class="right-section">
+          <button class="light-toggle">
+            <i class="fa-solid fa-circle-half-stroke"></i>
+          </button>
+          <img
+            src="https://i.pinimg.com/736x/aa/11/a2/aa11a200501102f682df3e2904828cd8.jpg"
+            alt="Profile"
+            class="profile-pic"
+          />
+        </div>
+      </div>
+
+      <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+          <div class="logo">Chats</div>
+          <div class="search-bar chat-src">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" placeholder="     Search..." />
+          </div>
+
+          <div class="chats">
+            <!-- Chat List -->
+            <div class="chat-item">
+              <img
+                src="https://i.pinimg.com/736x/1e/ff/53/1eff530e292d13cb4088062614b9eed8.jpg"
+                alt="Profile"
+                class="chat-item-image"
+              />
+              <div class="chat-item-content">
+                <div class="chat-item-name">Spidey</div>
+                <div class="chat-item-message">Pete: thwip! · 1h</div>
+              </div>
+            </div>
+            <div class="chat-item">
+              <img
+                src="https://i.pinimg.com/736x/32/cf/99/32cf992ffbb5c3201cb2fb4fc1ba01c9.jpg"
+                alt="Profile"
+                class="chat-item-image"
+              />
+              <div class="chat-item-content">
+                <div class="chat-item-name">
+                  Artificial Intelligence || BS...
+                </div>
+                <div class="chat-item-message">Val: unsint a message · 25m</div>
+              </div>
+            </div>
+            <div class="chat-item">
+              <img
+                src="https://i.pinimg.com/736x/29/63/2d/29632dffdc9ef129f973cb15a83f3f81.jpg"
+                alt="Profile"
+                class="chat-item-image"
+              />
+              <div class="chat-item-content">
+                <div class="chat-item-name">Luffy</div>
+                <div class="chat-item-message">Luffy: Set sail! · 1m</div>
+              </div>
+            </div>
+            <div class="chat-item">
+              <img
+                src="https://i.pinimg.com/736x/78/df/14/78df145e9ab3a732f1b438255a1eaa3a.jpg"
+                alt="Profile"
+                class="chat-item-image"
+              />
+              <div class="chat-item-content">
+                <div class="chat-item-name">Naruto</div>
+                <div class="chat-item-message">
+                  Naruto: Dattebayo · just now
+                </div>
+              </div>
+            </div>
+            <div class="chat-item">
+              <img
+                src="https://i.pinimg.com/736x/82/3f/d1/823fd1017a0df56e7fd27b1dc11df37c.jpg"
+                alt="Profile"
+                class="chat-item-image"
+              />
+              <div class="chat-item-content">
+                <div class="chat-item-name">Sasuke</div>
+                <div class="chat-item-message">Sasuke: ... · 3h</div>
+              </div>
+            </div>
+            <div class="chat-item">
+              <img
+                src="https://i.pinimg.com/736x/13/dd/e1/13dde107143d16be577ea74971ee9023.jpg"
+                alt="Profile"
+                class="chat-item-image"
+              />
+              <div class="chat-item-content">
+                <div class="chat-item-name">bunni</div>
+                <div class="chat-item-message">Let's play! · 55m</div>
+              </div>
+            </div>
+            <div class="chat-item">
+              <img
+                src="https://i.pinimg.com/736x/c8/f9/21/c8f921a88f88dc5908f85ad733c0ac5a.jpg"
+                alt="Profile"
+                class="chat-item-image"
+              />
+              <div class="chat-item-content">
+                <div class="chat-item-name">Matt Murdock</div>
+                <div class="chat-item-message">Matt: in dqredevol · 1m</div>
+              </div>
+            </div>
+            <div class="chat-item">
+              <img
+                src="https://i.pinimg.com/736x/b9/51/bf/b951bfb9bd8db6ed9067a3626923431d.jpg"
+                alt="Profile"
+                class="chat-item-image"
+              />
+              <div class="chat-item-content">
+                <div class="chat-item-name">Heisenberg</div>
+                <div class="chat-item-message">
+                  Mr White: Where's the money? · 10h
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chat Area -->
+        <div class="chat-area">
+          <!-- Top Bar -->
+          <div class="overlay-chat">
+            <div class="top-bar">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/en/2/2d/University_of_Perpetual_Help_System_DALTA_logo.png"
+                alt="Profile"
+                class="chat-item-image chat-image-perp"
+              />
+              <div class="chat-info">
+                <span class="chat-name">Perps</span>
+                <hr class="separator" />
+                <div class="chat-item-message">Active now</div>
+              </div>
+              <button class="clear-chat-btn" onclick="clearChat()">
+                <i class="fa-solid fa-trash"></i>
+              </button>
+            </div>
+
+            <!-- Chat Box -->
+            <div class="chat-bg"></div>
+            <div id="chat-box"></div>
+            <!-- Input Box -->
+            <div class="input-container">
+              <input
+                type="text"
+                id="user-input"
+                placeholder="Ask a friendly perps..."
+                onkeypress="handleKeyPress(event)"
+              />
+              <button
+                class="send-chat-btn"
+                type="button"
+                onclick="sendMessage()"
+              >
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>

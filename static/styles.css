@@ -1,0 +1,450 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #191919;
+  display: flex;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+}
+
+.top-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #242526;
+  padding: 0px 15px 0px 15px;
+  border-bottom: 1px solid #3a3b3c;
+  position: relative;
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 40px;
+}
+
+.search-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 250px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 10px 10px 10px 35px;
+  border: 1px solid #3a3b3c;
+  border-radius: 20px;
+  background: #242526;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  font-size: 16px;
+  color: gray;
+  cursor: pointer;
+}
+
+.chat-src {
+  width: 100%;
+}
+
+.icons {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 100px;
+  font-size: 22px;
+  color: white;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.light-toggle {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: white;
+}
+
+.profile-pic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* Container for Sidebar and Chat Area */
+.container {
+  display: flex;
+  flex: 1;
+}
+
+.sidebar {
+  width: 23%;
+  background: #242526;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #3a3b3c;
+  height: 92vh;
+  overflow-y: scrollbar;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 27px;
+  font-weight: bold;
+  text-align: left;
+  padding: 10px 0;
+  margin-left: 3px;
+}
+
+.search-bar input {
+  width: 95%;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: #3a3b3c;
+  color: #ffffff;
+}
+
+.chats {
+  margin-top: 25px;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+::-webkit-scrollbar {
+  width: 8px; /* Width of the scrollbar */
+}
+
+::-webkit-scrollbar-track {
+  background: #3a3b3c; /* Color of the track */
+  border-radius: 4px; /* Rounded corners for the track */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4e4f50; /* Color of the scrollbar thumb */
+  border-radius: 4px; /* Rounded corners for the thumb */
+}
+
+.chats::-webkit-scrollbar-thumb:hover {
+  background: #5f6062; /* Color of the thumb on hover */
+}
+
+.chat-item {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  color: #ffffff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+  margin-bottom: 10px; /* Add spacing between chat items */
+}
+
+.chat-item-image {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%; /* Make the image circular */
+  margin-right: 15px; /* Add spacing between image and text */
+}
+
+.chat-image-perp {
+  width: 40px;
+  height: 50px;
+}
+
+.chat-item-content {
+  flex-grow: 1; /* Allow content to take up remaining space */
+}
+
+.chat-item-name {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 5px; /* Add spacing between name and message */
+}
+
+.chat-item-message {
+  font-size: 14px;
+  font-weight: normal;
+  color: #aeb1b6;
+}
+
+.clear-chat-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  margin-left: auto;
+  padding: 8px;
+  transition: 0.3s;
+}
+
+.clear-chat-btn:hover {
+  color: red;
+}
+
+.chat-item:hover {
+  background: #3a3b3c;
+}
+
+.chat-area {
+  position: relative;
+  width: 77%;
+  flex-direction: column;
+  height: 90.5vh;
+  display: center;
+  padding: 15px;
+}
+
+.overlay-chat {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  height: 97%;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.top-bar {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 5px 15px;
+  border-bottom: 1px solid #3a3b3c;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1.5rem;
+  background-color: #191919; /* Optional: Add background color */
+  border-radius: 15px 15px 0px 0px;
+  z-index: 2;
+}
+chat-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+.chat-name {
+  font-size: 1.2rem; /* Match the font size in .top-bar */
+  margin-bottom: 2px; /* Add spacing between name and separator */
+}
+
+hr.separator {
+  border: 0; /* Remove default border */
+  margin: 1px 0; /* Spacing above and below the line */
+}
+
+.user,
+.bot {
+  z-index: 1;
+  max-width: 75%;
+  padding: 10px 15px;
+  border-radius: 18px;
+  font-size: 14px;
+  word-wrap: break-word;
+  display: inline-block;
+}
+
+.user {
+  align-self: flex-end;
+  background: #cd100a;
+  color: #fffff7;
+  border-bottom-right-radius: 5px;
+}
+
+.bot {
+  align-self: flex-start;
+  background: #424242;
+  color: #fffff9;
+  border-bottom-left-radius: 5px;
+}
+
+.input-container {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  padding: 15px;
+  border-top: 1px solid #3a3b3c;
+  gap: 10px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background: #3a3b3c;
+  color: #ffffff;
+  outline: none;
+}
+
+button {
+  background: #553fff;
+  color: #ffffff;
+  border: none;
+  padding: 10px 15px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+#chat-box {
+  position: relative;
+  flex: 1;
+  overflow-y: auto;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: none; /* No background here */
+  height: 100%;
+  min-height: 400px;
+  z-index: 1; /* Above .chat-bg */
+}
+
+.chat-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 60px;
+  background: url("https://gear5world.com/cdn/shop/articles/mugiwara_one_piece_pirate_3ae6890e-e560-4dcf-9b7b-2a5596011953.jpg?v=1739192568")
+    no-repeat center center;
+  border-radius: 15px 15px 0px 0px;
+  background-size: cover;
+  background-attachment: fixed;
+  opacity: 0.3;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.loader {
+  text-align: center;
+  display: flex;
+  gap: 5px;
+  padding: 2px;
+}
+
+.loader span {
+  display: inline-block;
+  width: 5px;
+  height: 5px;
+  background: #cdcdcd;
+  border-radius: 50%;
+  animation: loader 0.8s infinite alternate;
+}
+
+.loader span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loader span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes loader {
+  0% {
+    opacity: 0.9;
+    transform: scale(0.5);
+  }
+  100% {
+    opacity: 0.1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 1024px) {
+  .sidebar {
+    width: 30%;
+  }
+  .chat-area {
+    width: 70%;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar,
+  .top-section {
+    /* Add other classes to hide as needed */
+    display: none !important;
+  }
+
+  .chat-area {
+    height: 100vh;
+    width: 100% !important;
+    padding: 1rem; /* optional: for better spacing */
+  }
+}
+
+@media (max-width: 480px) {
+  .search-bar input {
+    font-size: 14px;
+    padding: 8px 8px 8px 30px;
+  }
+
+  .chat-item-image {
+    width: 40px;
+    height: 40px;
+  }
+
+  .chat-item-name {
+    font-size: 14px;
+  }
+
+  .chat-item-message {
+    font-size: 12px;
+  }
+
+  .chat-area {
+    padding: 10px;
+  }
+
+  .top-bar {
+    font-size: 1.2rem;
+    padding: 10px;
+  }
+
+  input[type="text"] {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+
+  .icons {
+    gap: 30px;
+  }
+}
